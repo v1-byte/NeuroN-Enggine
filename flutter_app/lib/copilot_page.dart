@@ -564,7 +564,7 @@ class _CopilotPageState extends State<CopilotPage> {
         ),
       _card(
         'Copilot konfigurasi',
-        'Saran dibuat oleh model lokal aktif. Copilot tidak menulis otomatis: setiap patch ditinjau sebagai diff, bisa diuji dengan eval, lalu diterima atau ditolak per berkas.',
+        'Saran dibuat oleh model lokal aktif. Copilot tidak menulis otomatis: setiap patch ditinjau sebagai diff, bisa diuji dengan eval, lalu diterima atau diabaikan per berkas.',
         icon: Icons.auto_awesome_outlined,
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           TextField(controller: _complaint, maxLines: 3, decoration: const InputDecoration(labelText: 'Keluhan / target perbaikan', hintText: 'Jawaban terlalu panjang dan sering mengulang…')),
