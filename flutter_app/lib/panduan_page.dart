@@ -42,7 +42,7 @@ const List<GuideGroup> kGuideGroups = [
       summary: 'Tiga langkah dari nol sampai bisa chat dengan AI lokal di HP.',
       steps: [
         'Siapkan model GGUF: impor dari penyimpanan HP, atau unduh dari Model Hub / Hugging Face.',
-        'Aktifkan model di Model Saya. Status di bagian atas Beranda berubah menjadi \"Lokal · …\" bila engine siap.',
+        'Aktifkan model di Model Saya. Status di bagian atas Beranda berubah menjadi "Lokal · …" bila engine siap.',
         'Buka tab Chat di bawah, lalu ketik pertanyaan Anda.',
       ],
       tips: ['Model kecil (1–3 miliar parameter) lebih lancar di HP dengan RAM terbatas.', 'Semua proses berjalan di perangkat; tidak perlu akun.'],
@@ -99,7 +99,7 @@ const List<GuideGroup> kGuideGroups = [
       steps: [
         'Model Hub: pilih model dari katalog (ada rekomendasi sesuai RAM perangkat), lalu unduh.',
         'Hugging Face: cari repositori, lihat format, berkas bobot, dan total ukurannya, lalu pilih berkas GGUF untuk diunduh.',
-        '\"Unduh model lengkap\" mengantrekan semua shard bobot beserta berkas tokenizer dan konfigurasi yang terdeteksi.',
+        '"Unduh model lengkap" mengantrekan semua shard bobot beserta berkas tokenizer dan konfigurasi yang terdeteksi.',
         'Untuk repositori privat atau gated, isi token Hugging Face (opsional).',
         'Unduhan berjalan di latar belakang. Pakai Wi-Fi agar kuota aman.',
       ],
@@ -117,7 +117,7 @@ const List<GuideGroup> kGuideGroups = [
         'Model lokal: impor dan kelola berkas GGUF.',
         'Menu di tiap model: Pakai, Rename, Verifikasi SHA-256, Lihat metadata, dan Hapus.',
         'Model yang diunduh dari Hugging Face punya ikon Periksa pembaruan untuk mengecek versi terbaru repositorinya.',
-        'Di tab Chat, ganti model lewat pemilih \"Model Chat\" tanpa keluar dari percakapan.',
+        'Di tab Chat, ganti model lewat pemilih "Model Chat" tanpa keluar dari percakapan.',
       ],
       tips: ['Verifikasi SHA-256 berguna untuk memastikan berkas tidak rusak setelah diunduh atau disalin.'],
       openTarget: 'Model Saya',
@@ -131,7 +131,7 @@ const List<GuideGroup> kGuideGroups = [
       title: 'Chat',
       summary: 'Ngobrol dengan model lokal. Riwayat tersimpan di perangkat.',
       steps: [
-        'Pilih model lewat \"Model Chat\" di bawah header, lalu ketik pesan dan kirim.',
+        'Pilih model lewat "Model Chat" di bawah header, lalu ketik pesan dan kirim.',
         'Ikon riwayat membuka percakapan lama; ikon tambah memulai percakapan baru.',
         'Di bawah tiap jawaban ada aksi: Salin, Lanjutkan (jawaban terpotong), Ulangi, Edit, dan Perbaiki (kirim ke Copilot bila jawaban kurang tepat).',
         'Percakapan juga bisa disalin seluruhnya dari menu panel AI.',
@@ -146,7 +146,7 @@ const List<GuideGroup> kGuideGroups = [
       title: 'Persona dan gaya jawaban',
       summary: 'Atur peran AI dan seberapa konsisten atau kreatif jawabannya.',
       steps: [
-        'Persona: pilih dari daftar, atau ketuk \"Persona baru\" untuk membuat sendiri (peran dan gaya jawaban). Persona yang sudah ada bisa diedit.',
+        'Persona: pilih dari daftar, atau ketuk "Persona baru" untuk membuat sendiri (peran dan gaya jawaban). Persona yang sudah ada bisa diedit.',
         'Persona berlaku mulai pesan berikutnya dan menggantikan system prompt proyek; instruksi akurasi aplikasi tetap ditambahkan.',
         'Preset akurasi (per model): Akurat untuk fakta, hitungan, dan kode; Bawaan mengikuti pengaturan proyek; Kreatif untuk ide dan tulisan bebas.',
       ],
@@ -164,7 +164,7 @@ const List<GuideGroup> kGuideGroups = [
         'Pilih cara menerapkan: Ganti seluruh berkas, Ganti pilihan (teks yang Anda pilih), atau Sisipkan di kursor.',
         'Periksa diff berwarna di lembar pratinjau, lalu ketuk Terapkan atau Batal. Hasilnya bisa dibatalkan dengan Undo.',
       ],
-      tips: ['Pilih dulu teks di editor lalu minta \"Perbaiki pilihan\" agar jawaban cocok dengan Ganti pilihan.'],
+      tips: ['Pilih dulu teks di editor lalu minta "Perbaiki pilihan" agar jawaban cocok dengan Ganti pilihan.'],
       openTarget: 'Workspace',
       openLabel: 'Buka Edit AI',
     ),
@@ -191,7 +191,7 @@ const List<GuideGroup> kGuideGroups = [
       steps: [
         'Impor dokumen lewat Impor → Knowledge / RAG.',
         'Buka Pengetahuan / RAG untuk melihat dokumen dan jumlah potongan teks (chunk) yang terindeks.',
-        'Nyalakan \"RAG di chat\" di Mesin & RAG.',
+        'Nyalakan "RAG di chat" di Mesin & RAG.',
       ],
       tips: ['RAG mati secara bawaan. Pastikan chat biasa sudah berjalan baik sebelum menyalakannya.', 'Embedding membutuhkan engine yang mendukungnya.'],
       openTarget: 'Data & RAG',
@@ -235,7 +235,7 @@ const List<GuideGroup> kGuideGroups = [
       summary: 'Jalankan perintah apa pun dengan mengetik, dan pakai pintasan bila keyboard fisik terhubung.',
       steps: [
         'Buka Palet perintah lewat menu Tampilan atau ikon terminal di activity bar, lalu ketik untuk menyaring.',
-        'Palet juga berisi \"Buka: …\" untuk semua alat AI, Panduan penggunaan, dan Pintasan keyboard.',
+        'Palet juga berisi "Buka: …" untuk semua alat AI, Panduan penggunaan, dan Pintasan keyboard.',
         'Pintasan: Ctrl+S simpan, Ctrl+Shift+S simpan semua, Ctrl+F cari, Ctrl+G ke baris, Ctrl+Shift+P palet, Ctrl+Shift+M panel Masalah, F8 / Shift+F8 masalah berikutnya / sebelumnya, Shift+Alt+F rapikan JSON.',
       ],
       tips: ['Perintah yang tidak berlaku untuk berkas aktif tampil nonaktif.'],
@@ -280,7 +280,7 @@ const List<GuideGroup> kGuideGroups = [
       summary: 'Atur privasi.json milik sebuah model.',
       steps: [
         'Buka Privasi, lalu pilih berkas yang akan diedit.',
-        'Ambil dan edit isinya. Penanda \"belum disimpan\" muncul bila ada perubahan.',
+        'Ambil dan edit isinya. Penanda "belum disimpan" muncul bila ada perubahan.',
         'Pilih Simpan saja, atau Simpan & pakai untuk langsung menerapkannya.',
       ],
       tips: ['Guardrail bukan jaminan keamanan; tetap perlu validasi dan pengawasan manusia.'],
@@ -362,7 +362,7 @@ const List<GuideGroup> kGuideGroups = [
       title: 'Pembaruan dan Tentang',
       summary: 'Cek versi aplikasi dan pasang rilis baru.',
       steps: [
-        'Saat aplikasi dibuka, NeuroN memeriksa rilis baru di GitHub Releases. Bila ada, muncul dialog \"Update NeuroN tersedia\".',
+        'Saat aplikasi dibuka, NeuroN memeriksa rilis baru di GitHub Releases. Bila ada, muncul dialog "Update NeuroN tersedia".',
         'Pilih Unduh & pasang untuk melanjutkan ke installer Android, atau Nanti untuk melewatinya.',
         'Bantuan → Tentang NeuroN menampilkan versi dan informasi pembuat.',
       ],

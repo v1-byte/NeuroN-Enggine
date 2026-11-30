@@ -187,7 +187,7 @@ class _FrostbyteSplashState extends State<FrostbyteSplash> with SingleTickerProv
   /// Huruf muncul satu per satu, lalu kilau cahaya menyapu dari kiri ke kanan.
   Widget _brandText(double t, double shimmer) {
     const chars = kSplashBrand;
-    final n = chars.length;
+    const n = chars.length;
     final letters = <Widget>[];
     for (var i = 0; i < n; i++) {
       final start = 0.26 + 0.34 * (i / n);

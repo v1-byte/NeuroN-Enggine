@@ -1152,10 +1152,6 @@ class _NeuraHomeState extends State<NeuraHome> with WidgetsBindingObserver {
     }
   }
 
-  Future<void> _openFeatures() async => _showTool('Fitur');
-
-  Future<void> _openThemePicker() async => _showTool('Tema');
-
   String get _activeModelPath {
     for (final m in _localModels) {
       if (m['active'] == true) return '${m['path'] ?? ''}';
