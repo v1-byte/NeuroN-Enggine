@@ -286,7 +286,7 @@ class _CollapsibleTextState extends State<CollapsibleText> {
   @override
   Widget build(BuildContext context) {
     const style = TextStyle(fontSize: 12, height: 1.4, color: Colors.white);
-    final long = widget.text.length > widget.maxChars;
+    final long = widget.text.length > widget.maxChars || widget.text.split('\n').length > widget.previewLines;
     if (!long) return SelectableText(widget.text, style: style);
     final shown = _open ? widget.text : widget.text.split('\n').take(widget.previewLines).join('\n');
     return Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
