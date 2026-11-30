@@ -60,10 +60,10 @@ class _DiffViewState extends State<DiffView> {
         child: Text(n == null ? '' : '$n', textAlign: TextAlign.right, style: const TextStyle(fontFamily: 'monospace', fontSize: 10, height: 1.4, color: vsIconIdle)),
       );
 
-  Widget _row(NumberedDiffLine r, int digits) {
+  Widget _row(NumberedDiffLine r, int digits, int occurrence) {
     final skip = r.kind == DiffKind.skip;
     return Container(
-      key: ValueKey('diff-row-${r.kind.name}'),
+      key: ValueKey('diff-row-${r.kind.name}${occurrence == 1 ? '' : '-$occurrence'}'),
       color: _bg(r.kind),
       padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
       child: Row(mainAxisSize: MainAxisSize.min, children: [
@@ -100,8 +100,15 @@ class _DiffViewState extends State<DiffView> {
         final rows = numberDiff(_diff, full: _full);
         final shown = rows.length > widget.maxRows ? rows.sublist(0, widget.maxRows) : rows;
         final digits = '${_diff.lines.length}'.length;
+        final occurrences = <DiffKind, int>{};
+        final rowWidgets = <Widget>[];
+        for (final r in shown) {
+          final occurrence = (occurrences[r.kind] ?? 0) + 1;
+          occurrences[r.kind] = occurrence;
+          rowWidgets.add(_row(r, digits, occurrence));
+        }
         return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          for (final r in shown) _row(r, digits),
+          ...rowWidgets,
           if (rows.length > widget.maxRows)
             Padding(
               padding: const EdgeInsets.all(8),

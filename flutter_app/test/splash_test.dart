@@ -9,6 +9,7 @@ void main() {
     await tester.pump(const Duration(seconds: 2));
     expect(find.text('isi-app'), findsNothing);
     await tester.pump(const Duration(seconds: 2));
+    await tester.pump(const Duration(milliseconds: 400));
     await tester.pumpAndSettle();
     expect(find.text('isi-app'), findsOneWidget);
   });

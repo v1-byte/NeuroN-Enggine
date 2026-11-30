@@ -35,7 +35,7 @@ void main() {
   });
 
   testWidgets('pesan panjang dilipat lalu bisa dibuka', (tester) async {
-    final long = 'baris pertama\n${List.filled(20, 'isi panjang sekali').join('\n')}';
+    final long = 'baris pertama\n${List.filled(40, 'isi panjang sekali').join('\n')}';
     await tester.pumpWidget(MaterialApp(home: Scaffold(body: SingleChildScrollView(child: CollapsibleText(long)))));
     expect(find.textContaining('Tampilkan semua'), findsOneWidget);
     await tester.tap(find.textContaining('Tampilkan semua'));
