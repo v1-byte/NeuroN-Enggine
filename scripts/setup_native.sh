@@ -52,12 +52,13 @@ ensure_source() {
     return 0
   fi
   if in_git_repo; then
-    if git -C "$ROOT" config -f .gitmodules --get-regexp "submodule\\..*\\.path" 2>/dev/null | grep -q " $rel\$"; then
+    if git -C "$ROOT" ls-files --stage -- "$rel" | awk '$1 == "160000" { found = 1 } END { exit found ? 0 : 1 }'; then
       echo "[..] Mengambil submodule $rel"
       git -C "$ROOT" submodule update --init --depth 1 -- "$rel"
     else
-      echo "[..] Mendaftarkan submodule $rel"
-      git -C "$ROOT" submodule add "$url" "$rel"
+      echo "[..] Meng-clone source $rel (gitlink belum tercatat)"
+      rm -rf "$abs"
+      git clone --depth 1 "$url" "$abs"
     fi
   else
     echo "[..] Bukan repo git; meng-clone $url ke $rel"
