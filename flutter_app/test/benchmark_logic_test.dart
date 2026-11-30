@@ -114,7 +114,7 @@ void main() {
   });
 
   test('Markdown memuat metrik; CSV meng-escape koma dan tanda kutip', () {
-    final r = BenchRecord(ts: 't', model: 'm,"x".gguf', device: 'Pixel', pp: 512, tg: 128, reps: 3, ppTps: 150.26, ppSd: 2, tgTps: 12.5, tgSd: 0.5, threads: 6);
+    const r = BenchRecord(ts: 't', model: 'm,"x".gguf', device: 'Pixel', pp: 512, tg: 128, reps: 3, ppTps: 150.26, ppSd: 2, tgTps: 12.5, tgSd: 0.5, threads: 6);
     final md = toMarkdown(r.withQuality(8, 12));
     expect(md, contains('150.3'));
     expect(md, contains('8/12'));

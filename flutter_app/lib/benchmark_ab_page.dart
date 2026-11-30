@@ -340,7 +340,7 @@ class _BenchmarkAbPageState extends State<BenchmarkAbPage> {
       Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         for (var i = 0; i < _picks.length; i++) _picker(i),
         Wrap(spacing: 8, runSpacing: 4, children: [
-          if (canAdd) TextButton.icon(onPressed: _busy ? null : _addModel, icon: const Icon(Icons.add, size: 18), label: Text('Tambah model (maks $kAbMaxModels)')),
+          if (canAdd) TextButton.icon(onPressed: _busy ? null : _addModel, icon: const Icon(Icons.add, size: 18), label: const Text('Tambah model (maks $kAbMaxModels)')),
           TextButton.icon(onPressed: _busy ? null : _reverse, icon: const Icon(Icons.swap_vert, size: 18), label: const Text('Balik urutan')),
         ]),
         const SizedBox(height: 4),
@@ -442,12 +442,9 @@ class _BenchmarkAbPageState extends State<BenchmarkAbPage> {
         ],
         const SizedBox(height: 10),
         Text(
-          (balanced
-                  ? 'Catatan: urutan seimbang menguji tiap model dua kali (maju lalu mundur) dan menggabungkan putarannya, sehingga pengaruh panas yang menaik terbagi rata. '
-                      'Ini meredam bias linear, bukan melenyapkannya: throttling mendadak atau HP yang sudah panas sejak awal tetap memengaruhi angka. '
-                  : 'Catatan: model yang diuji lebih awal diuji pada HP yang lebih dingin. Pilih urutan seimbang, atau balik urutan lalu ulangi; bila hasilnya konsisten, perbedaannya nyata. ') +
-              'Semua model memakai template bawaan GGUF, tanpa LoRA/Modelfile proyek. Uji kualitas adalah mini-suite 12 kasus (selisih 1 kasus dianggap seri), bukan benchmark akademik. '
-                  'RAM "perkiraan" berarti puncak RAM tidak bisa direset di perangkat ini, jadi angkanya RAM proses saat uji selesai.',
+          '${balanced
+              ? 'Catatan: urutan seimbang menguji tiap model dua kali (maju lalu mundur) dan menggabungkan putarannya, sehingga pengaruh panas yang menaik terbagi rata. Ini meredam bias linear, bukan melenyapkannya: throttling mendadak atau HP yang sudah panas sejak awal tetap memengaruhi angka. '
+              : 'Catatan: model yang diuji lebih awal diuji pada HP yang lebih dingin. Pilih urutan seimbang, atau balik urutan lalu ulangi; bila hasilnya konsisten, perbedaannya nyata. '}Semua model memakai template bawaan GGUF, tanpa LoRA/Modelfile proyek. Uji kualitas adalah mini-suite 12 kasus (selisih 1 kasus dianggap seri), bukan benchmark akademik. RAM "perkiraan" berarti puncak RAM tidak bisa direset di perangkat ini, jadi angkanya RAM proses saat uji selesai.',
           style: const TextStyle(color: muted, fontSize: 11),
         ),
         const SizedBox(height: 8),
