@@ -197,7 +197,7 @@ void main() {
     await t.pumpAndSettle();
     expect(find.byKey(const ValueKey('copilot-change-$_path')), findsNothing);
     expect(calls.any((c) => c.method == 'copilotApply'), isFalse);
-    expect(find.textContaining('ditolak'), findsOneWidget);
+    expect(find.textContaining('Usulan untuk $_path ditolak.'), findsOneWidget);
   });
 
   testWidgets('undo ditolak saat berkas diubah lagi; riwayat tetap, bisa dilepas manual', (t) async {
