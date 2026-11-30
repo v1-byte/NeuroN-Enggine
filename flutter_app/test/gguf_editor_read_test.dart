@@ -51,7 +51,7 @@ void main() {
             'matched': q.isEmpty ? 290 : 1,
             'offset': (call.arguments as Map)['offset'],
             'items': [
-              {'name': q.isEmpty ? 'token_embd.weight' : 'blk.3.attn_q.weight', 'shape': [896, 151936], 'type': 'Q4_K', 'bytes': 76000000, 'params': 136134656, 'offset': 0},
+              {'name': q.isEmpty ? 'token_embd.weight' : 'blk.3.attn_q.weight', 'shape': [896, 151936], 'type': 'Q4_K', 'bytes': 76000000, 'params': 136134656, 'offset': 0}, // gitleaks:allow
             ],
           };
         case 'ggufArray':
