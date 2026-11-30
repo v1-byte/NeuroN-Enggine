@@ -56,6 +56,9 @@ jobs:
           flutter analyze
           flutter test
 
+      - name: Set up llama.cpp native source
+        run: ./scripts/setup_native.sh
+
       - name: Test Kotlin modules
         run: ./gradlew testDebugUnitTest --no-daemon
 
